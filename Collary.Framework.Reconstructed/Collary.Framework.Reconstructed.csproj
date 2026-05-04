@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    
+    <!-- Package metadata -->
+    <PackageId>Collary.Framework</PackageId>
+    <Version>2.0.0</Version>
+    <Authors>Collary Team</Authors>
+    <Description>Modern cross-platform UI framework built on SDL2</Description>
+    <RepositoryUrl>https://github.com/collary/collary</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Collary.Native.Reconstructed\Collary.Native.Reconstructed.csproj" />
+  </ItemGroup>
+
+</Project>
